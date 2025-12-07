@@ -1,0 +1,22 @@
+{
+  "depots": [
+    {"id": "depot-1", "lat": 12.9716, "lon": 77.5946}
+  ],
+  "plants": [
+    {"id": "plant-1", "name": "Biogas Plant A", "lat": 12.9723, "lon": 77.5800, "capacity_t": 50},
+    {"id": "plant-2", "name": "WTE Plant B", "lat": 12.9850, "lon": 77.6000, "capacity_t": 100}
+  ],
+  "fleet": [
+    {"id": "truck-1", "capacity_t": 5, "fe_km_per_l": 3.5},
+    {"id": "truck-2", "capacity_t": 5, "fe_km_per_l": 3.2}
+  ],
+  "points": [
+    {"id": "p1", "lat": 12.9750, "lon": 77.5900, "demand_t": 0.5},
+    {"id": "p2", "lat": 12.9730, "lon": 77.5960, "demand_t": 0.8},
+    {"id": "p3", "lat": 12.9700, "lon": 77.6050, "demand_t": 0.6},
+    {"id": "p4", "lat": 12.9660, "lon": 77.5950, "demand_t": 0.7},
+    {"id": "p5", "lat": 12.9800, "lon": 77.5880, "demand_t": 0.9},
+    {"id": "p6", "lat": 12.9770, "lon": 77.6020, "demand_t": 0.4},
+    {"id": "p7", "lat": 12.9690, "lon": 77.5850, "demand_t": 0.3}
+  ]
+}
